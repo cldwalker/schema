@@ -2,7 +2,6 @@ Title: Classes
 Date: 2026-11-22
 Tags:
 Preview: true
-Skip-Archive: true
 
 This page shows all the classes in this ontology and how they relate to one another. This ontology has 4 schema.org classes and 4 tagaholic.me classes.
 
