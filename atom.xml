@@ -4,11 +4,22 @@
   <subtitle>cldwalker's ontology based on Schema.org</subtitle>
   <link href="https://tagaholic.me/schema/atom.xml" rel="self"/>
   <link href="https://tagaholic.me/schema/"/>
-  <updated>2026-11-30T00:36:27+00:00</updated>
+  <updated>2026-12-05T06:54:59+00:00</updated>
   <id>https://tagaholic.me/schema/</id>
   <author>
     <name>cldwalker</name>
   </author>
+  <entry>
+    <id>https://tagaholic.me/schema/Prison.html</id>
+    <link href="https://tagaholic.me/schema/Prison.html"/>
+    <title>Prison</title>
+    <updated>2026-12-05T23:59:59+00:00</updated>
+    <content type="html"><![CDATA[<div><p class="breadcrumbs"><a class="external" target="_blank" rel="noopener" href="https://schema.org/Thing">Thing</a> &gt; <a class="external" target="_blank" rel="noopener" href="https://schema.org/Organization">Organization</a> &gt; <a class="external" target="_blank" rel="noopener" href="https://schema.org/LocalBusiness">LocalBusiness</a> &gt; Prison</p><h2 id="properties">Properties</h2><ul>
+<li><strong><a class="external" target="_blank" rel="noopener" href="https://schema.org/url">url</a></strong>: <a href="Prison.html">Prison.html</a></li>
+</ul><h2 id="extends">Extends</h2><ul>
+<li><a class="external" target="_blank" rel="noopener" href="https://schema.org/LocalBusiness">LocalBusiness</a></li>
+</ul></div>]]></content>
+  </entry>
   <entry>
     <id>https://tagaholic.me/schema/HumanConcept.html</id>
     <link href="https://tagaholic.me/schema/HumanConcept.html"/>
